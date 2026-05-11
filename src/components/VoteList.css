@@ -1,0 +1,20 @@
+.vote-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.vote-list__heading {
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  margin-bottom: 0.75rem;
+}
+
+.vote-list__items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}

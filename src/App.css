@@ -1,0 +1,35 @@
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.app__header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.app__title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.app__subtitle {
+  margin-top: 0.4rem;
+  color: #64748b;
+  font-size: 1rem;
+}
+
+.app__main {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (max-width: 768px) {
+  .app__main {
+    grid-template-columns: 1fr;
+  }
+}

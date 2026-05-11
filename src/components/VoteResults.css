@@ -1,0 +1,97 @@
+.vote-results {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid #e2e8f0;
+}
+
+.vote-results h2 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.vote-results__total {
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: #64748b;
+}
+
+.vote-results--empty p {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.vote-results__list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.vote-results__entry {
+  display: grid;
+  grid-template-columns: 2rem 1fr 4fr 2rem;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.vote-results__rank {
+  font-weight: 700;
+  color: #6366f1;
+}
+
+.vote-results__info {
+  display: flex;
+  flex-direction: column;
+}
+
+.vote-results__name {
+  font-weight: 600;
+}
+
+.vote-results__category {
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+.vote-results__bar-wrap {
+  background: #e2e8f0;
+  border-radius: 4px;
+  height: 6px;
+  overflow: hidden;
+}
+
+.vote-results__bar {
+  height: 100%;
+  background: #6366f1;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.vote-results__votes {
+  text-align: right;
+  font-weight: 700;
+  color: #6366f1;
+}
+
+.vote-results__reset {
+  margin-top: 0.5rem;
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  color: #64748b;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.vote-results__reset:hover {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #dc2626;
+}
